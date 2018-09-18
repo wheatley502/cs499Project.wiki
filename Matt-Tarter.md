@@ -1,3 +1,6 @@
+9/06
+* Developed user stories for case modeling assignment
+
 9/16 
 * Worked on the system model for the Project Planning and Requirements document.
 * Successfully compiled current mobile application on both Android emulation and IOS application
