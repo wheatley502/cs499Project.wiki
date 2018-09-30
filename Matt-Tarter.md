@@ -1,11 +1,13 @@
-# **Bio ** 
+### **Bio**
 Matt Tarter is a Computer Engineering student at the University of Kentucky. Matt has internship experience working at an MEP consulting firm in Lexington, KY. 
 
-# **Word Count**
+### **Word Count**
 Overall: 500 words  
 Case Modeling assignment: 190  
 Project Planning assignment: 240  
 Developer's Notes: 70  
+
+### **Developer's Notes**  
 
 9/06
 * Developed user stories for case modeling assignment
