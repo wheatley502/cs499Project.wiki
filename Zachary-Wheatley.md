@@ -1,4 +1,5 @@
-_**WORD COUNT**_
+# WORD COUNT: 1,052
+
 
 //////FILE #1//////
 
