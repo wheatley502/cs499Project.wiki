@@ -1,3 +1,5 @@
+_**WORD COUNT**_
+
 //////FILE #1//////
 
 Delta V Innovations:
@@ -95,6 +97,7 @@ In conclusion, we believe that, in partnership with Delta V Innovations, our add
 
 
 /////FILE #2/////
+
 Delta V Innovations:
 Mobile Application
 
