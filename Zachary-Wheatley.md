@@ -1,7 +1,7 @@
-# WORD COUNT: 1,052
+# WORD COUNT: 1,600
 
 
-//////FILE #1//////
+## //////FILE #1//////
 
 Delta V Innovations:
 Mobile Application
@@ -97,7 +97,7 @@ Conclusion
 In conclusion, we believe that, in partnership with Delta V Innovations, our addition to their mobile app will help elevate their app to be more user friendly and truly help Delta V Innovations to reach their goal of improving crash reporting. 
 
 
-/////FILE #2/////
+## /////FILE #2/////
 
 Delta V Innovations:
 Mobile Application
@@ -166,3 +166,21 @@ Technology Issues
 Working with Experts to ensure that we understand how to use React Native.
 Implementation Issues
 Ensuring that we put in proper research on how to build the application comments needed for the final project.
+
+## //////FILE #3///////
+
+2. Detailed Design
+
+	2.1 Detailed Method Design
+
+While interacting with our application, there are several key functions which will ensure that the application runs at its highest level. The largest and most difficult group of functions which we will have to implement have to do with the camera system. In order for us to get a good scan of an ID or VIN barcode, we need to have a system that will be able to start the camera, display the image on the screen, allow the user to capture a good scan, and finally be able to access that image easy to retrieve the barcode data. Using a React Native package, which helps to interface with the camera’s for both iOS and Android devices, we are able to achieve this functionality without having to break our backs writing that intensive code. From that, our job is to properly implement the start camera, display camera, and capture image functions so that it works in our user interface and is simple to use. 
+
+When implementing the ID scanner, we will send the image through a Google Barcode decryption API which will then give use the data which is contained on the ID such as name, date of birth, address, license class, and any restrictions on the license. After that is done, we will display that data on the user interface and the user will have the opportunity to save the data to a report. 
+
+When implementing the VIN scanner, we use the same Google API to decrypt the barcode, but that doesn't just give back the data that we need. Because of the complex way in which a VIN is stored into the barcode, there needs to be further work done in order to get data. After receiving the raw VIN, we will interface with an API from the National Highway Traffic Safety Administration (or NHTSA), which is a segment from the United States Department of Transportation. The API from NHTSA gives us the ability to look us individual VINs and receive very detailed information which we can use to find out the specific year, make, model and more about the car. After all that is done, we will look up the car in our own database and display the corresponding information on the user interface. The user will also be given the option to save the car to a specific report they are working on.
+ 
+	2.2 User Interface Design
+
+For the user interface of our application, we took from the design set forth from our client and the design work done by the last CS 499 team which worked on this project.
+
+In the image to the left, you can see the “References” menu on the application, which has already been built out by the previous team. Two buttons will be added, the “ID Scanner” and “VIN Scanner”. When either of the buttons are pressed, you will be prompted with the respective scanner view. In the scanner view, it will prompt you to hold the camera still and ask you to capture an image of the ID or VIN you are trying to scan. Finally, you will be given a screen which contains a read out of the data presented by the barcode that you just scanned.
