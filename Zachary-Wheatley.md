@@ -185,7 +185,7 @@ For the user interface of our application, we took from the design set forth fro
 
 In the image to the left, you can see the “References” menu on the application, which has already been built out by the previous team. Two buttons will be added, the “ID Scanner” and “VIN Scanner”. When either of the buttons are pressed, you will be prompted with the respective scanner view. In the scanner view, it will prompt you to hold the camera still and ask you to capture an image of the ID or VIN you are trying to scan. Finally, you will be given a screen which contains a read out of the data presented by the barcode that you just scanned.
 
-## //////FILE #3///////
+## //////FILE #4///////
 
 Field Mobile Application
 
@@ -336,4 +336,21 @@ We planned our application around 2 user stories and 10 test cases
 Product effort (number of person hours for this assignment)
 Matt Tarter - 65 hours
 Zachary Wheatley - 65 hours
+
+
+## //////FILE #5///////
+
+
+Zachary Wheatley
+CS 499
+19 Oct 2018
+
+Ethics Short Essay
+
+	As a person, one of the most important things that you can realize is that you don’t now and never will know everything and that, on occasion, you will be wrong. To understand this fact of life, you can live a life where you will be open to more ideas and ways of thinking. Not understanding this will lead to failure, will make those you work with on any project resent you and not trust you. In the example of the Killer Robot, we can see how a programmer’s psychology turned a cutting edge robotics project into a complete disaster.
+	In the example of the Killer Robot, a programmer named Randy Samuels, who worked on an innovative robot project at Silicon Techtronics, Inc., was indicted in the murder of Bart Matthews, who operated the robot which was designed and built by Randy Samuels and Silicon Techtronics, Inc. In the third article of the series titled “’Killer Robot’ programmer was Prima Donna, co-works claim”, gives us a lot of insight on how it was to work with programmer Randy Samuels. 
+	Professor Skinner from the Department of Software Psychology at Silicon Valley University gives us an insight on what a programmer being called a ‘Prima Donna’ actually means. Professor Skinner says, “This is a term used to refer to a programmer who just cannot accept criticism, or more accurately, cannot accept his or her own fallibility.” As I stated about, this is the very type of attitude that could cause someone to get themselves into trouble. One of Randy’s co-workers gives an example of an incident involving Randy Samuels. 
+“One co-worker told of an incident in which Samuels stormed out of a quality assurance meeting. This meeting involved Samuels and three 'readers' of a software module which he had designed and implemented. Such a meeting is called a code review. One of the readers mentioned that Samuels had used a very inefficient algorithm (program) for achieving a certain result and Samuelson "turned beet red." He yelled a stream of obscenities and then left the meeting. He never returned.”
+	That incident can give us a deep understanding of exactly how bad and how deeply rooted Randy Samuels’ had a sense of extreme self-worth and over confident. In a meeting, which sole purpose is to provide feedback on code so that it can work at the highest level possible, Randy was unable to even take an ounce of feedback and even stormed out and yelled at his critics.
+	The programming errors made by Randy which lead to the death of Bart Matthews, might have been prevented if Randy would have been open to criticism by his peers. This is just another example of how not knowing your faults can lead to your downfall.
 
