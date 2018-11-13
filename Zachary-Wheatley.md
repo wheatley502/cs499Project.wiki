@@ -1,4 +1,4 @@
-# WORD COUNT: 1,600
+# WORD COUNT: 2885
 
 
 ## //////FILE #1//////
@@ -184,3 +184,156 @@ When implementing the VIN scanner, we use the same Google API to decrypt the bar
 For the user interface of our application, we took from the design set forth from our client and the design work done by the last CS 499 team which worked on this project.
 
 In the image to the left, you can see the “References” menu on the application, which has already been built out by the previous team. Two buttons will be added, the “ID Scanner” and “VIN Scanner”. When either of the buttons are pressed, you will be prompted with the respective scanner view. In the scanner view, it will prompt you to hold the camera still and ask you to capture an image of the ID or VIN you are trying to scan. Finally, you will be given a screen which contains a read out of the data presented by the barcode that you just scanned.
+
+## //////FILE #3///////
+
+Field Mobile Application
+
+Team Members
+Matt Tarter
+Zachary Wheatley
+ 
+Customer Information
+Delta V Innovations
+Mike Flamm
+ 
+Class Information
+CS 499 Senior Design
+Dr. Jane Hayes
+11/12/2018
+
+
+
+Table of Contents
+
+Implementation
+Source code listing with in-line comments
+User’s manual – format of your choosing
+Administrator’s manual (configuration) along with System requirements and Installation – format of your choosing – note that this may be one paragraph of text
+
+Testing
+Test plan, test cases, test results for one level of testing in addition to acceptance testing (unit or integration or system PLUS acceptance) – you must perform all these levels but must only provide deliverables for acceptance testing plus one other level
+
+Technical Metric Collection (seek “waiver” for metrics that do not apply)
+Estimated story points (or lines of code or function points)
+Actual lines of code (or function points) – as implemented 
+Complexity of each module (class or method) (such as McCabe’s cyclomatic complexity, Module coupling indicator for each module (from Chidamber-Kemerer (CK) metrics), Weighted methods per class (for each class) (also from CK metrics))
+Complexity of overall system (such as depth of inheritance tree, Coupling between object classes (both are CK metrics))
+Product size (such as number of user stories, number of acceptance test plans, etc.)
+Product effort (number of person hours for this assignment)
+Defects (number detected during the quality assurance reviews, if any)
+
+User’s Manual
+
+In order to access the VIN Scanner and the Driver’s License Scanner in the application, on the front page of the application, which is prompted when you open up the application, there is a button called “Reference Material.” Click on that button and a menu will open which will contain several options, two of which being “VIN Scanner” and “ID Scanner.” If you click on either of the buttons, you will be prompted with a camera. Hold that camera up to the VIN barcode or ID barcode. Keep the barcode in the camera until the camera closes, in which case the barcode will have been scanned. The next screen will appear automatically and will contain information gather from the scan.
+
+Administrator’s Manual
+
+In order to install the Delta V Innovations Field Mobile Application, the user must have a mobile device with a camera built into the device. This device must be running either iOS (Apple’s iPhone operating system) or Android (A Google designed operating system used on Google, Samsung, and other manufacturers phones). 
+
+If running iOS, you will need to be running iOS 10.0 or later. (It is preferable if the user’s device is running the most up-to-date version of iOS.) To start the installation process, go to the Apple App Store on the device and navigate to the search section of the App Store. Do a search for “Delta V Innovations”. Look for the application icon and application name that is shown to the right in the search results. To install, click the button to the right of the app icon which says “Get”. The application will then download and be present in one of the pages on the user’s iPhone.
+
+If running Android, you will need to be running Android 7.0 (Nougat) or later. (It is preferable if the user’s device is running the most up-to-date version of Android.) To start the installation process, go to the Google Play store on the device and navigate to the search section of the Google Play store. Do a search for “Delta V Innovations”. Look for the application icon and application name that is shown above in the search results. To install, click the button to the right of the app icon which says “Install”. The application will then download and be present in one of the pages on the user’s Android.
+
+2. Testing
+Acceptance Testing
+
+In order to ensure that the application is functioning as intended we have created test cases based on expectations discussed in meetings with our project customer. These test cases check that the features of the application work and interact with the application user as intended. Figure 2.1 is a test case chart with case numbers, descriptions of the test cases and the conditions under which they pass or fail. 
+
+Test Case #
+Test Case
+Pass Conditions
+Fail Conditions
+Result
+1
+User touches navigation button for VIN Scanner
+Navigation button turns opaque showing user has touched it. Upon release the application will navigate to VIN Scanner screen.
+Button does not turn opaque. Application does not navigate to VIN Scanner screen or takes to long to navigate. 
+Pass
+2
+User touches navigation button for ID Screen
+Navigation button turns opaque showing user has touched it. Upon release the application will navigate to ID Scanner screen.
+Button does not turn opaque. Application does not navigate to ID Scanner screen or takes to long to navigate. 
+Pass
+3
+User correctly scans VIN barcode
+Information is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+Pass
+4
+User correctly scans ID or VIN barcode 
+Information is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+Pass
+Figure 2.1
+
+System Testing
+
+System testing is testing the completed product that has been integrated into the necessary other software and hardware. We used system testing to ensure that the completed product performs correctly when integrated into the hardware and other software components and so that we know which part of the system is failing under which conditions. 
+
+Test Case #
+Test Case
+Pass Conditions
+Fail Conditions
+Result
+1
+Camera opens
+User is able to see on the screen what the camera is looking at
+User is unable to see on the screen what the camera is looking at
+Pass
+2
+Detecting Barcode
+When a barcode is shown in front of camera, the camera is able to detect that and capture that image
+When a barcode is shown in front of camera, the camera is unable to detect that and capture that image
+Pass
+3
+Proper Decoding
+For a given barcode scan, the system decodes the information on the barcode correctly. 
+For a given barcode scan, the system decodes the information on the barcode incorrectly. 
+Pass
+4
+Interaction with API
+The API sends and receives correct data. 
+The API sends and receives incorrect data
+Pass
+5
+User Interface
+The User Interface is shown correctly across all devices
+The User Interface is shown incorrectly across all devices
+Pass
+6
+Effects on other application features
+No other features of the application are affected by the addition of this feature
+Other features of the application are affected by the addition of this feature
+Pass
+
+
+ Testing Quality Review
+
+During the production of our application, we referenced the test cases we made in order to test individual parts of our code to ensure that we were building correctly towards our end goal. We believe that the test cases we made helped to clearly define that end goal and we overall very helpful in getting us closer and closer to our end goal of a final product.
+
+3. Technical Metric Collection
+Estimated story points (or lines of code or function points)
+
+Task #
+Task Description
+Story Point Estimation
+1
+Barcode Scanner
+8
+2
+Read Scanned Data for Driver’s License
+4
+3
+Read Scanned Data for VIN
+4
+4
+Communicate with API for VIN
+2
+
+Product size
+We planned our application around 2 user stories and 10 test cases
+Product effort (number of person hours for this assignment)
+Matt Tarter - 65 hours
+Zachary Wheatley - 65 hours
+
