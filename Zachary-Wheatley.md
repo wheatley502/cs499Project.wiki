@@ -354,3 +354,162 @@ Ethics Short Essay
 	That incident can give us a deep understanding of exactly how bad and how deeply rooted Randy Samuels’ had a sense of extreme self-worth and over confident. In a meeting, which sole purpose is to provide feedback on code so that it can work at the highest level possible, Randy was unable to even take an ounce of feedback and even stormed out and yelled at his critics.
 	The programming errors made by Randy which lead to the death of Bart Matthews, might have been prevented if Randy would have been open to criticism by his peers. This is just another example of how not knowing your faults can lead to your downfall.
 
+
+## //////FILE #6///////
+
+Maintenance Assignment
+
+Analysis
+Requirements or User Stories
+
+Task #
+Task Description
+Story Point Estimation
+1
+Barcode Scanner
+8
+2
+Read Scanned Data for Driver’s License
+4
+3
+Read Scanned Data for VIN
+4
+4
+Communicate with API for VIN
+2
+5
+Manual Entry for VIN
+2
+6
+History of VIN Scans
+2
+7
+Delete VIN Scan History
+2
+
+
+Paper Interface Prototype
+
+For the user interface of our application, we took from the design set forth from our client and the design work done by the last CS 499 team which worked on this project.
+
+In the image to the left, you can see the “References” menu on the application, which has already been built out by the previous team. Two buttons will be added, the “ID Scanner” and “VIN Scanner”. When either of the buttons are pressed, you will be prompted with the respective scanner view. In the scanner view, it will prompt you to hold the camera still and ask you to capture an image of the ID or VIN you are trying to scan. Finally, you will be given a screen which contains a read out of the data presented by the barcode that you just scanned. 
+
+
+
+
+
+
+Updated acceptance test plan
+
+Below is the acceptance test plan that we used to test the application.
+Test Case #
+Test Case
+Pass Conditions
+Fail Conditions
+1
+User touches navigation button for VIN Scanner
+Navigation button turns opaque showing user has touched it. Upon release the application will navigate to VIN Scanner screen.
+Button does not turn opaque. Application does not navigate to VIN Scanner screen or takes to long to navigate. 
+2
+User touches navigation button for ID Screen
+Navigation button turns opaque showing user has touched it. Upon release the application will navigate to ID Scanner screen.
+Button does not turn opaque. Application does not navigate to ID Scanner screen or takes to long to navigate. 
+3
+User correctly scans VIN barcode
+Information is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+4
+User correctly scans ID barcode 
+Information is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+5
+User manually enters VIN barcode
+Entered data is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+6
+User navigates to view VIN scan history
+User is taken to a screen where they are able to view previous scans done by the VIN scanner
+User is not prompted with previous scans done by the VIN scanner
+7
+User deletes pass scans
+The data of the past scans is completely deleted from the device
+Data from old scans are still present on the device
+
+Detailed Design
+Updated Detail Design
+
+While interacting with our application, there are several key functions which will ensure that the application runs at its highest level. The largest and most difficult group of functions which we will have to implement have to do with the camera system. In order for us to get a good scan of an ID or VIN barcode, we need to have a system that will be able to start the camera, display the image on the screen, allow the user to capture a good scan, and finally be able to access that image easy to retrieve the barcode data. Using a React Native package, which helps to interface with the camera’s for both iOS and Android devices, we are able to achieve this functionality without having to break our backs writing that intensive code. From that, our job is to properly implement the start camera, display camera, and capture image functions so that it works in our user interface and is simple to use. 
+
+When implementing the ID scanner, we will send the image through a Google Barcode decryption API which will then give use the data which is contained on the ID such as name, date of birth, address, license class, and any restrictions on the license. After that is done, we will display that data on the user interface and the user will have the opportunity to save the data to a report. 
+
+When implementing the VIN scanner, we use the same Google API to decrypt the barcode, but that doesn't just give back the data that we need. Because of the complex way in which a VIN is stored into the barcode, there needs to be further work done in order to get data. After receiving the raw VIN, we will interface with an API from the National Highway Traffic Safety Administration (or NHTSA), which is a segment from the United States Department of Transportation. The API from NHTSA gives us the ability to look us individual VINs and receive very detailed information which we can use to find out the specific year, make, model and more about the car. After all that is done, we will look up the car in our own database and display the corresponding information on the user interface. The user will also be given the option to save the car to a specific report they are working on.
+
+With the twist that we received from our business partner, we had to then implement a history log along with the ability to delete the history log. This required us to, after each scan of either the VIN barcode or the ID barcode, store the data locally on the device. We were able to achieve this through the React Native system to work with the system storage on both iOS and Android devices. After being able to do this, we also created a function which would give us the ability to delete the log. This was achieved through the same React Native system which helped us to store the log in the system storage. 
+
+
+
+
+Updated User Interface Design
+
+In the updated user interface, we worked with the other Delta V Innovations Mobile team who was tasked with the redesign of the mobile application. We selected to use a lighter grey for the background color with white buttons. This holds true throughout the entire application. Below are pictures of the entire user interface that we built out for the project.
+
+The first image is the layout of the VIN barcode scanner. This show from the launch of the application all the to the end result of the data being displayed.
+
+
+
+The second image is the ID scanner. This also shows from the launch of the application all the way to the end result of the data being displayed. 
+
+
+
+
+
+
+Updated Design Pattern Use
+
+To make the mobile application feel cohesive we will be using the same color palette and font across every screen the user navigates. The interface aims to be simple and intuitive for users to effectively record necessary information. After reviewing the design of the mobile application last semester, our customer provided us with guidelines for the applications appearance. 
+
+Our color palette for the project is shown below with color names and RGB/HTML color code values.
+
+
+The font used in all text is Century Gothic. The background of the application will be in light grey and the text will be in black.  
+
+Quality Assurance Review
+
+I feel as if the strict design requirements that we set out for ourselves helped to guide our application design and was able to lead to our success in completing what our business partner was asking for in the final product. We were able to follow the design that we laid out with out any problems and are very proud of our work.
+
+
+5
+User manually enters VIN barcode
+Entered data is processed correctly by API’s and app navigates to next screen to display info to user
+Information is not processed correctly. User isn’t automatically taken to next screen. Application takes too long to process information. 
+Pass
+6
+User navigates to view VIN scan history
+User is taken to a screen where they are able to view previous scans done by the VIN scanner
+User is not prompted with previous scans done by the VIN scanner
+Pass
+7
+User deletes pass scans
+The data of the past scans is completely deleted from the device
+Data from old scans are still present on the device
+Pass
+
+
+7
+Manual VIN Entry
+User is able to enter a VIN manual and get the same data they would get from a scan
+User is unable to enter a VIN manual and get the same data they would get from a scan
+Pass
+8
+VIN Scan History
+Application is storing the data from previous VIN scans done on the application
+Application is not storing the data from previous VIN scans done on the application
+Pass
+9
+Delete VIN Scan History
+User is able to delete all of the VIN scan history that is stored on the application
+User is unable to delete all of the VIN scan history that is store on the application
+Pass
+
+Product size
+We planned our application around 7 user stories and 16 test cases
